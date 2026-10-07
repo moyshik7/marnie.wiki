@@ -8,8 +8,7 @@ A self-hosted AI workspace like Odysseus (by pewdiepie) but made in nodejs with 
 <br />
 <br />
 <br />
-<br />
-<br />
+
 ### Name taken from 2014 anime "When Marnie Was There"
 
 <p align="center">
