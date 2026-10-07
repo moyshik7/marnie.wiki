@@ -1,1 +1,61 @@
-Welcome to the marnie wiki!
+# Marnie
+A self-hosted AI workspace like Odysseus (by pewdiepie) but made in nodejs with more (and in some cases less) features according to my own preference
+### Name taken from 2014 anime "When Marnie Was There"
+
+<p align="center">
+![When Marnie was here original poster](https://raw.githubusercontent.com/moyshik7/marnie/main/branding/when-marnie-was-there-original-poster.png)
+</p>
+
+
+## Setup (NodeJS)
+
+#### Clone this repo
+```bash
+git clone https://github.com/moyshik7/marnie.git
+cd marnie
+```
+
+
+#### Install Dependencies
+
+```bash
+npm install
+cd frontend && npm install && npm run build && cd ..
+```
+
+#### Copy and edit environment config
+```bash
+cp .env.example .env
+```
+
+#### Start the server (Backend and Frontend together)
+```bash
+npm start
+npm run dev
+```
+
+The app is accessible at [http://localhost:3000](http://localhost:3000)
+
+
+
+> Development: Run Vite frontend in hot-reload dev mode
+> `npm run frontend:dev   # http://localhost:5173 (proxied to :3000)`
+
+
+
+
+## Environment Variables
+
+| Variable              | Default                  | Description                                |
+|-----------------------|--------------------------|--------------------------------------------|
+| `PORT`                | `3000`                   | HTTP port                                  |
+| `OLLAMA_BASE_URL`     | `http://localhost:11434` | Ollama server URL                          |
+| `DEFAULT_MODEL`       | `qwen3.5:9B`             | Default model name                         |
+| `DISCORD_WEBHOOK_URL` | —                        | Discord webhook for alerts                 |
+| `WORKSPACE_DIR`       | `./workspace`            | Root directory for file operations         |
+| `DB_PATH`             | `./data/marnie.db`       | SQLite database path                       |
+
+
+## API Documentation
+
+See [`API Documentation`](https://github.com/moyshik7/marnie/wiki/API-Docs) for full API reference.
