@@ -1,5 +1,15 @@
 # Marnie
 A self-hosted AI workspace like Odysseus (by pewdiepie) but made in nodejs with more (and in some cases less) features according to my own preference
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moyshik7/marnie/main/branding/screenshot-browser.png" alt="Marnie Ui (In browser)"/>
+</p>
+
+<br />
+<br />
+<br />
+<br />
+<br />
 ### Name taken from 2014 anime "When Marnie Was There"
 
 <p align="center">
