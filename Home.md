@@ -3,7 +3,7 @@ A self-hosted AI workspace like Odysseus (by pewdiepie) but made in nodejs with 
 ### Name taken from 2014 anime "When Marnie Was There"
 
 <p align="center">
-![When Marnie was here original poster](https://raw.githubusercontent.com/moyshik7/marnie/main/branding/when-marnie-was-there-original-poster.png)
+  <img src="https://raw.githubusercontent.com/moyshik7/marnie/main/branding/when-marnie-was-there-original-poster.png" alt="When Marnie was here original poster"/>
 </p>
 
 
